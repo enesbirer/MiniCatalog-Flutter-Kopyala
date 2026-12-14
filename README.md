@@ -2,7 +2,11 @@
 
 MiniCatalog, Flutter ile geliştirilmiş bir mobil ürün katalogu ve sepet simülasyonudur. Kullanıcılar ürünleri inceleyebilir, arayabilir, kategorilere göre filtreleyebilir ve sepete ekleyebilir.
 
-## Özellikler
+## Proje Hakkında
+
+Uygulama, mobil geliştirme sürecinde Flutter ile ekran oluşturma, sayfalar arası gezinme, API üzerinden veri alma, yerel veri yedeği kullanma ve uygulama içi durum yönetimi konularını bir araya getirir.
+
+### Temel Özellikler
 
 - Ürünleri iki sütunlu katalog görünümünde listeleme
 - Ürün adına ve açıklamasına göre arama
@@ -26,24 +30,15 @@ MiniCatalog, Flutter ile geliştirilmiş bir mobil ürün katalogu ve sepet sim�
 - `ChangeNotifier` ile sepet durum yönetimi
 - Flutter widget testleri
 
-## Proje Yapısı
+## Ekran Görüntüleri
 
-```text
-mini_katalog/
-├── assets/
-│   ├── data/
-│   └── images/
-├── lib/
-│   ├── models/
-│   ├── screens/
-│   ├── services/
-│   ├── state/
-│   └── widgets/
-├── screenshots/
-├── test/
-├── pubspec.yaml
-└── README.md
-```
+| Ana Sayfa | Ürün Detayı |
+|:---:|:---:|
+| ![Ana Sayfa](screenshots/01-ana-sayfa.png) | ![Ürün Detayı](screenshots/02-urun-detay.png) |
+
+| Sepet – Dolu | Sepet – Boş |
+|:---:|:---:|
+| ![Sepet Dolu](screenshots/03-sepet-dolu.png) | ![Sepet Boş](screenshots/04-sepet-bos.png) |
 
 ## Kurulum
 
@@ -68,17 +63,17 @@ flutter analyze
 flutter test
 ```
 
-## Ekran Görüntüleri
+## Geliştirici
 
-Aşağıdaki görseller, proje klasöründeki `screenshots/` dizinine eklendiğinde burada görüntülenir.
+**Enes Birer** – Amasya Üniversitesi Bilgisayar Mühendisliği öğrencisi.
 
-| Ana Sayfa | Ürün Detayı |
-|:---:|:---:|
-| ![Ana Sayfa](screenshots/01-ana-sayfa.png) | ![Ürün Detayı](screenshots/02-urun-detay.png) |
+İlgi alanları arasında backend geliştirme, yapay zekâ uygulamaları, web ve mobil yazılım geliştirme ile veritabanı sistemleri yer almaktadır.
 
-| Sepet – Dolu | Sepet – Boş |
-|:---:|:---:|
-| ![Sepet Dolu](screenshots/03-sepet-dolu.png) | ![Sepet Boş](screenshots/04-sepet-bos.png) |
+## Software Persona – 20. Dönem
+
+Bu proje, **Software Persona 20. Dönem** (TNC Group) kapsamındaki mobil uygulama geliştirme çalışması olarak hazırlanmıştır. Çalışma kapsamında Flutter kullanılarak ürün listeleme, ürün detaylarını görüntüleme, arama ve filtreleme ile sepet işlemlerini içeren çalışan bir mobil uygulama geliştirilmiştir.
+
+Bu depo, dönem projesinin kaynak kodlarını, proje dosyalarını ve uygulamanın ekran görüntülerini içermektedir.
 
 ---
 **Geliştiren:** Enes Birer
